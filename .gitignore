@@ -1,0 +1,20 @@
+# Data (the full dataset is large — downloaded separately, not committed)
+data/UT_HAR/
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+*.textClipping
+-.textClipping
+
+# NOTE: We intentionally DO commit:
+#   outputs/cnnlstm.pt, outputs/cnn1d.pt   (needed by the deployed app)
+#   outputs/*.png, outputs/*.gif           (shown in README + app)
+#   app_data/demo_samples.npz              (sample data for the app)

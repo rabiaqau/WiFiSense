@@ -1,0 +1,2 @@
+# System (apt) packages for Streamlit Cloud.
+# None needed for this app — file kept empty intentionally.

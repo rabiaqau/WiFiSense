@@ -1,0 +1,6 @@
+# Dependencies for the deployed Streamlit app (CPU-only, minimal).
+# Streamlit Cloud installs these automatically from this file.
+streamlit>=1.30
+torch>=2.0
+numpy
+matplotlib
