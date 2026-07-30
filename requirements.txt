@@ -1,6 +1,7 @@
 # Dependencies for the deployed Streamlit app.
 # CPU-only PyTorch (the default CUDA build is ~2GB and fails on the free tier).
-# NOTE: requires Python 3.11 — set this in Streamlit "Advanced settings" at deploy.
+# REQUIRES Python 3.11 — set this in Streamlit "Advanced settings" when deploying.
+# (torch has no wheels for Python 3.13/3.14, so the Python version MUST be pinned.)
 --extra-index-url https://download.pytorch.org/whl/cpu
 
 streamlit
