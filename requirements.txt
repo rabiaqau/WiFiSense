@@ -4,6 +4,7 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 
 streamlit
+starlette<0.36.0
 torch==2.9.0
 numpy
 matplotlib
